@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "py-mcp-client"
+version = "1.0.0"
+authors = [
+  { name = "Your Name", email = "your.email@example.com" },
+]
+description = "A Python client for interacting with MCP servers via Server-Sent Events and JSON-RPC"
+readme = "README.md"
+requires-python = ">=3.6"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yourusername/py-mcp-client"
+Repository = "https://github.com/yourusername/py-mcp-client.git"
+Issues = "https://github.com/yourusername/py-mcp-client/issues"
